@@ -7,3 +7,9 @@ Discussed SRS requirements, future meeting times, and what kind of development s
 Meeting #2: Feb. 8th 12:30 - 1:00 P.M 
 
 Met just after class on Tuesday in order to further discuss what we wanted to do for our SRS document. After looking at the template we decided that we would divide the work up into 4 parts since there were 4 sections. After this, we discussed how we would handle the read me and made our initial commit to the Github repository. We then made sure that everyone understood when sprint 1 was due and when they would need to have their individual work finished.
+
+***
+
+Meeting #3: March. 1st 6:30 - 7:30 P.M
+
+Met during lab. Discussed what we missed on sprint 1 and consulted with the TA to figure out what we needed to do to fix it. Created sprint 2 along with a host of issues. Assigned people to work on both the class and sequence diagrams. Fixed a few sprint 1 items.
