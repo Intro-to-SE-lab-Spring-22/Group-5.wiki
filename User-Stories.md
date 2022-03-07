@@ -31,14 +31,45 @@ Priority:
 **Sending and Accepting Friend Requests:**
 
 As a user, I would be able to send friend requests to people and accept friend requests that are sent to me.
+Steps:
+> 1) Search friend's name.
+> 2) Push "Send Friend Request"\"Accept Friend Request".
+
+Risk:
+> The people sending friend requests may not be who they say they are.
+
+Priority:
+> High
 ***
 
 **Interacting with Friend's Posts:**
 
 As a user, I would be able to interact with my friend's posts such as viewing and scrolling through friend's timelines.
+
+Steps:
+> 1) Be logged into your account.
+> 2) Press the "like" or "comment" button.
+> 3) Continue scrolling through timeline.
+
+Risk:
+> The people commenting may not be who the profile says.
+
+Priority:
+> Medium
 ***
 
 **Liking, Sharing, and Commenting on Friend's Posts**
 
 As a user, I would be able to like, comment, and share my friend's posts on their status or timeline.
+
+Steps:
+> 1) Be logged into your account.
+> 2) Press "like", "comment", or "share".
+> 3) If "comment" or "share" is chosen complete the post action.
+
+Risk:
+> People may not be who they say they are online.
+
+Priority:
+> Medium
 
