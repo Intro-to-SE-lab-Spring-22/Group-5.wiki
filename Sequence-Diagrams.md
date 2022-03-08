@@ -1,1 +1,2 @@
-In Progress
+** Create Account**
+![CreateAccountSequence drawio](https://user-images.githubusercontent.com/63369395/157138858-a49c7325-c1bd-46f4-85fb-2ff9ae5b31b7.png)
