@@ -16,3 +16,11 @@
 **View Posts**
 
 ![ViewPosts drawio](https://user-images.githubusercontent.com/63369395/157166869-79fb29fe-5ec8-4a75-9b9b-24093b8bcec7.png)
+
+
+**Comment on Friend's Post**
+
+![Comment drawio](https://user-images.githubusercontent.com/63369395/157167886-3eb4ff06-3e00-459d-9726-69529ae84147.png)
+
+
+
