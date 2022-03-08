@@ -13,3 +13,11 @@ Met just after class on Tuesday in order to further discuss what we wanted to do
 Meeting #3: March. 1st 6:30 - 7:30 P.M
 
 Met during lab. Discussed what we missed on sprint 1 and consulted with the TA to figure out what we needed to do to fix it. Created sprint 2 along with a host of issues. Assigned people to work on both the class and sequence diagrams. Fixed a few sprint 1 items.
+
+***
+
+Meeting #4: March 2nd 2:00-3:00 P.M.
+
+Met to make sure everyone understood which tasks were assigned to them and started working on tasks.
+
+ 
