@@ -20,4 +20,8 @@ Meeting #4: March 2nd 2:00-3:00 P.M.
 
 Met to make sure everyone understood which tasks were assigned to them and started working on tasks.
 
- 
+***
+
+Meeting #5: March 8th 6:30-7:30 P.M.
+
+We met during lab and formulated short term future plans after getting feedback from the TA. This mostly consisted of fleshing out Sprint 2's goals, finalizing the class diagrams, and talk of UI design choices.
