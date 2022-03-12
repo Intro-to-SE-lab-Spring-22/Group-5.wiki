@@ -33,6 +33,13 @@ Steps:
 
 Priority:
 > High
+
+Task breakdown:
+> Create timeline and status pages
+
+> Create models for timeline and statuses
+
+> Create buttons and input boxes for writing and posting messages
 ***
 
 **Sending and Accepting Friend Requests:**
