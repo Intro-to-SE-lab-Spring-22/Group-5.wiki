@@ -54,6 +54,13 @@ Risk:
 
 Priority:
 > High
+
+Task breakdown:
+> Create friends list page
+
+> Create system for sending and accepting friend requests
+
+> Authenticate friends against user database
 ***
 
 **Interacting with Friend's Posts:**
@@ -70,6 +77,13 @@ Risk:
 
 Priority:
 > Medium
+
+Task breakdown:
+> Add viewing pages for timelines
+
+> Link viewing pages to user's friendslist
+
+> Create interactive buttons to perform actions to a user's friend's posts
 ***
 
 **Liking, Sharing, and Commenting on Friend's Posts**
@@ -87,3 +101,9 @@ Risk:
 Priority:
 > Medium
 
+Task breakdown:
+> Add comment model to posts and timeline
+
+> Add sections in database for storing comments
+
+> Add display pages for individual posts' comments
