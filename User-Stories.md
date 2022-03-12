@@ -13,6 +13,13 @@ Risk:
 
 Priority:
 > High
+
+Task breakdown:
+> Make login page
+
+> Create submission forms
+
+> Add error messages
 ***
 
 **Composing, Editing, and Posting Statuses to Timeline:**
