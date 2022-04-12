@@ -24,8 +24,10 @@ Task breakdown:
 > Add error messages
 
 Acceptance Testing: 
->  Test 100% login completion rate
->  Test for comprehensive error messages
+
+> Test 100% login completion rate
+
+> Test for comprehensive error messages
 
 ***
 
@@ -50,7 +52,9 @@ Task breakdown:
 > Create buttons and input boxes for writing and posting messages
 
 Acceptance Testing: 
+
 >  Test 100% edit/post/creation completion
+
 >  Test for comprehensive error messages upon incorrect data or required fields being empty
 
 ***
@@ -76,7 +80,9 @@ Task breakdown:
 > Authenticate friends against user database
 
 Acceptance Testing: 
+
 >  Test 100% code coverage on sending/accepting friend requests
+
 >  Ensure 100% database display rate for a logged-in user's friends
 
 ***
@@ -104,7 +110,9 @@ Task breakdown:
 > Create interactive buttons to perform actions to a user's friend's posts
 
 Acceptance Testing: 
+
 >  Test 100% code coverage on creating a comment
+
 >  Test 100% code coverage on liking posts along with no duplicates
 
 ***
@@ -132,5 +140,7 @@ Task breakdown:
 > Add display pages for individual posts' comments
 
 Acceptance Testing: 
+
 >  Test 100% code coverage on creating a comment
+
 >  Test 100% code coverage on liking posts along with no duplicates
