@@ -22,6 +22,11 @@ Task breakdown:
 > Create submission forms
 
 > Add error messages
+
+Acceptance Testing: 
+>  Test 100% login completion rate
+>  Test for comprehensive error messages
+
 ***
 
 **Composing, Editing, and Posting Statuses to Timeline:**
@@ -43,6 +48,11 @@ Task breakdown:
 > Create models for timeline and statuses
 
 > Create buttons and input boxes for writing and posting messages
+
+Acceptance Testing: 
+>  Test 100% edit/post/creation completion
+>  Test for comprehensive error messages upon incorrect data or required fields being empty
+
 ***
 
 **Sending and Accepting Friend Requests:**
@@ -64,6 +74,11 @@ Task breakdown:
 > Create system for sending and accepting friend requests
 
 > Authenticate friends against user database
+
+Acceptance Testing: 
+>  Test 100% code coverage on sending/accepting friend requests
+>  Ensure 100% database display rate for a logged-in user's friends
+
 ***
 
 **Interacting with Friend's Posts:**
@@ -87,6 +102,11 @@ Task breakdown:
 > Link viewing pages to user's friendslist
 
 > Create interactive buttons to perform actions to a user's friend's posts
+
+Acceptance Testing: 
+>  Test 100% code coverage on creating a comment
+>  Test 100% code coverage on liking posts along with no duplicates
+
 ***
 
 **Liking, Sharing, and Commenting on Friend's Posts**
@@ -110,3 +130,7 @@ Task breakdown:
 > Add sections in database for storing comments
 
 > Add display pages for individual posts' comments
+
+Acceptance Testing: 
+>  Test 100% code coverage on creating a comment
+>  Test 100% code coverage on liking posts along with no duplicates
