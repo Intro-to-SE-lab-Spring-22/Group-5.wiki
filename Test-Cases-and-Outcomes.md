@@ -15,3 +15,11 @@ Inputs - Username and Password
 Expected Outputs - Sufficient error messages upon incorrect information and User login upon correct
 
 Outcome: No errors discovered
+***
+Test Case 3: Posts and likes
+
+Inputs - Post, Likes
+
+Expected Outputs - Posts can be created and a post's likes can be incremented
+
+Outcome: No errors discovered
