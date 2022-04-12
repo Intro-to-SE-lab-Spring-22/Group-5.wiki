@@ -4,7 +4,9 @@ As a user, I would be able to log in to my account.
 
 Steps:
 > 1) Input username.
+> 2) Input email.
 > 2) Input password.
+> 2) Input password confirmation.
 > 3) Login.
 > 4) View account information.
 
@@ -29,7 +31,8 @@ As a user, I would be able to create new posts, edit my posts, and post my statu
 Steps:
 > 1) Create/Edit post link.
 > 2) Write message.
-> 3) Post message.
+> 3) Optionally add image.
+> 4) Post message.
 
 Priority:
 > High
@@ -92,8 +95,8 @@ As a user, I would be able to like, comment, and share my friend's posts on thei
 
 Steps:
 > 1) Be logged into your account.
-> 2) Press "like", "comment", or "share".
-> 3) If "comment" or "share" is chosen complete the post action.
+> 2) Press "like", "comment".
+> 3) If "comment" or "like" is chosen complete the post action.
 
 Risk:
 > People may not be who they say they are online.
