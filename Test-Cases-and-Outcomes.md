@@ -8,7 +8,7 @@ Outcome: Discovered an incorrect error message on Password confirmation, will su
 
 
 ***
-Test Case 2: Account Creation
+Test Case 2: Account Login
 
 Inputs - Username and Password
 
