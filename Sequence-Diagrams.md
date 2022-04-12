@@ -6,6 +6,7 @@
 **Create Post**
 
 ![CreatePost drawio](https://user-images.githubusercontent.com/63369395/157164786-5e22c79b-1802-4d43-b0bb-7df4f149c0ed.png)
+
 (Inputs also include image input which is then put in the database)
 
 **Add Friend**
