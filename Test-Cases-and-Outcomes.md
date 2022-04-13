@@ -26,7 +26,7 @@ Outcome: No errors discovered
 
 ***
 
-Test Case 3: Comments
+Test Case 4: Comments
 
 Inputs - A post, then a comment on that post
 
