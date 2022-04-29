@@ -148,6 +148,7 @@ Acceptance Testing:
 ***
 
 **Checking, Updating, and Accessing user inbox:**
+
 As a user, I would like to check messages from other users that I have sent or received from other accounts. 
 
 Steps:
@@ -175,6 +176,7 @@ Acceptance Testing:
 ***
 
 **Sending Messages Directly to Users:**
+
 As a user, I would like to send private messages directly to and from other users on the rally app.
 
 Steps:
