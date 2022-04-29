@@ -144,3 +144,62 @@ Acceptance Testing:
 >  Test 100% code coverage on creating a comment
 
 >  Test 100% code coverage on liking posts along with no duplicates
+
+***
+
+**Checking, Updating, and Accessing user inbox:**
+As a user, I would like to check messages from other users that I have sent or received from other accounts. 
+
+Steps:
+> 1) Sign into your user account.
+> 2) Enter your inbox in the navigation bar at the bottom of the screen.
+> 3) Click any of the cards in the bottom half of the page to view old chats of sent or received messages.
+
+Risk:
+> Scams or malicious messages can be sent through messages to users. Compromising accounts and passwords
+
+Priority:
+> Medium
+
+Task Breakdown:
+> Add message model for user message information.
+> Create new views for listing threads in inbox, creating threads, and viewing threads in inbox.
+> Create templates for the inbox and old messages.
+
+Acceptance Testing: 
+
+> Test 100% of viewing user messages.
+
+> Test 100% on checking if users are established friends.
+
+***
+
+**Sending Messages Directly to Users:**
+As a user, I would like to send private messages directly to and from other users on the rally app.
+
+Steps:
+> 1) Sign into your user account.
+> 2) Enter your inbox in the navigation bar at the bottom of the screen. 
+> 3) Either access old messages or click start a direct message.
+> 4) Enter your friends username and proceed to message them in the middle box.
+
+Risk:
+> Unregulated messages to and from others on the app
+
+Priority:
+> Medium
+
+Task Breakdown:
+> Add body text field to message model.
+> Create views for sending messages and checking for user friends.
+> Check whether or not a user is the sender or receiver within the views.
+> Create form for sending messages.
+
+Acceptance Testing: 
+
+> Test 100% of sending user messages.
+
+> Test 100% of message length and receiving messages.
+
+
+
